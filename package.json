@@ -1,10 +1,10 @@
 {
   "dependencies": {
-    "expres": "^0.0.5",
     "express": "^5.2.1"
   },
-  "name": "blibiotecaarthurdutra",
+  "name": "bibliotecam2",
   "version": "1.0.0",
+  "description": "Teste",
   "main": "index.js",
   "devDependencies": {
     "nodemon": "^3.1.14"
@@ -15,6 +15,5 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
-  "description": ""
+  "license": "ISC"
 }
